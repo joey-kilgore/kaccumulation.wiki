@@ -6,7 +6,7 @@ given a stimulation frequency, this procedure finds how many action potentials t
 Note that this uses the pulseTrain electrode.  
 
 ## findFiringFreqAutomated()  
-Automates the findFiringFreq method listed above. This tests findFiringFreq with stimulation values of 1, 10, and 150:100:950  
+Automates the findFiringFreq method listed above. This tests findFiringFreq with stimulation values of 1Hz, 10Hz, and 150Hz:100Hz:950Hz  
 
 ## findCarryOver(stimAmp, stimDur, [[pulseFreq], stimFreq])  
 Given a stimulation amplitude and duration (which should be sufficient for block), this proc determines how long this block is maintained after the stimulation has been turned off. To do this in an efficient manner, we use a continuous pulse train. This pulse train (set by pulseFreq or default 40Hz) will continue to send APs while the stimulation is on, and continue when it is turned off. The carryover value displayed by this function is the arrival time of the first action potential that has not been blocked. If the trial isn't set to run long enough, it will automatically retry with a longer post block testing duration.  
